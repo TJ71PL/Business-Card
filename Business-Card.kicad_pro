@@ -672,6 +672,10 @@
     [
       "fb70d53e-2011-4359-8040-afa96a1a3fec",
       "LED Array"
+    ],
+    [
+      "a2c071ee-2499-4e20-b42b-3d73139ff914",
+      "MCU"
     ]
   ],
   "text_variables": {},
