@@ -620,7 +620,15 @@
       "sort_asc": true,
       "sort_field": "Reference"
     },
-    "bus_aliases": {},
+    "bus_aliases": {
+      "DISPLAY_BUS": [
+        "SDA",
+        "SCL",
+        "SHDW",
+        "INT1",
+        "INT2"
+      ]
+    },
     "connection_grid_size": 50.0,
     "drawing": {
       "dashed_lines_dash_length_ratio": 12.0,
@@ -661,7 +669,7 @@
         "uuid": "b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048"
       }
     ],
-    "used_designators": "L1,D1-306,BT1,#PWR1-2,U1-4,R1-18,J1",
+    "used_designators": "L1,D1-360,BT1,#PWR1-18,U1-4,R1-18,J1,C1-4",
     "variants": []
   },
   "sheets": [
@@ -676,6 +684,26 @@
     [
       "a2c071ee-2499-4e20-b42b-3d73139ff914",
       "MCU"
+    ],
+    [
+      "e05004f1-100d-425c-847b-88375909e30a",
+      "Matrix 3"
+    ],
+    [
+      "7217ec59-69f5-4f25-947c-2cefcaef3b95",
+      "Matrix 2"
+    ],
+    [
+      "a261f9ee-dc1b-4df2-9373-5dc688525304",
+      "Matrix 5"
+    ],
+    [
+      "14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6",
+      "Matrix 4"
+    ],
+    [
+      "299a0e61-a6c2-4973-86e9-6569e1d3bda4",
+      "Power"
     ]
   ],
   "text_variables": {},
