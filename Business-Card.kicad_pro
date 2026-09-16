@@ -704,6 +704,10 @@
     [
       "299a0e61-a6c2-4973-86e9-6569e1d3bda4",
       "Power"
+    ],
+    [
+      "4aef317a-bfb6-4b23-a3d8-7a21f418df4a",
+      "Motion Sensor"
     ]
   ],
   "text_variables": {},

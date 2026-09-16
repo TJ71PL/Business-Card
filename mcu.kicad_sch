@@ -1520,7 +1520,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Business-Card:Raytac_MDBT53"
 			(at 175.26 30.48 0)
 			(hide yes)
 			(show_name no)
