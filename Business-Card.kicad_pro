@@ -50,7 +50,7 @@
         "silk_text_thickness": 0.1,
         "silk_text_upright": false,
         "zones": {
-          "border_display_style": 2,
+          "border_display_style": 0,
           "border_hatch_pitch": 0.5,
           "corner_radius": 0.0,
           "corner_smoothing": 0,
@@ -60,7 +60,7 @@
           "hatch_smoothing_level": 0,
           "hatch_smoothing_value": 0.1,
           "hatch_thickness": 1.0,
-          "min_clearance": 0.5,
+          "min_clearance": 0.0,
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
@@ -535,7 +535,7 @@
     "annotate_start_num": 0,
     "annotation": {
       "method": 0,
-      "sort_order": 0
+      "sort_order": 1
     },
     "bom_export_filename": "${PROJECTNAME}.csv",
     "bom_fmt_presets": [],
@@ -669,7 +669,7 @@
         "uuid": "b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048"
       }
     ],
-    "used_designators": "L1,D1-360,BT1,#PWR1-18,U1-4,R1-18,J1,C1-4",
+    "used_designators": "L1,D1-544,BT1,#PWR1-19,U1-5,R1-18,J1,C1-4",
     "variants": []
   },
   "sheets": [
@@ -687,18 +687,18 @@
     ],
     [
       "e05004f1-100d-425c-847b-88375909e30a",
-      "Matrix 3"
+      "Matrix 1"
     ],
     [
-      "7217ec59-69f5-4f25-947c-2cefcaef3b95",
+      "63abeafd-c3ee-433d-823b-d54afad80476",
       "Matrix 2"
     ],
     [
-      "a261f9ee-dc1b-4df2-9373-5dc688525304",
-      "Matrix 5"
+      "2565bce9-38cf-4a96-ba37-c0ec70f241ac",
+      "Matrix 3"
     ],
     [
-      "14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6",
+      "be8fc993-10ef-4b4a-9bba-cf09699b3ea0",
       "Matrix 4"
     ],
     [

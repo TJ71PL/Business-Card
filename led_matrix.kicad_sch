@@ -3933,7 +3933,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0026bf76-0dcb-4157-bc04-3ce5b098dc7d")
-		(property "Reference" "D267"
+		(property "Reference" "D21"
 			(at 153.67 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4012,27 +4012,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "e43440f9-f8a4-40df-b90a-7e8593d9e7da")
+			(uuid "38367232-2f5d-4d22-9d27-63b6ee1b7c80")
 		)
 		(pin "2"
-			(uuid "a025b1f9-69f0-406f-a1e7-957306c813b0")
+			(uuid "a5cd2f02-d5ee-4fed-9386-e98dea2ff194")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D292")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D183")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D275")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D111")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D283")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D255")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D267")
+					(reference "D21")
 					(unit 1)
 				)
 			)
@@ -4049,7 +4049,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "013c0434-9861-45e4-827c-db46caa6302f")
-		(property "Reference" "D103"
+		(property "Reference" "D58"
 			(at 115.57 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4128,27 +4128,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "c239d151-532b-4fb8-a80f-b1716d487695")
+			(uuid "83db595b-dd80-4fc8-bc8a-e8bfe041238a")
 		)
 		(pin "2"
-			(uuid "bf6d3c08-96aa-4d51-9137-2545c2c37110")
+			(uuid "a76f8e5b-7261-4883-8d61-5bd417c6cab7")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D127")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D161")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D111")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D89")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D119")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D233")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D103")
+					(reference "D58")
 					(unit 1)
 				)
 			)
@@ -4165,7 +4165,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03578b90-2ad6-4683-9fe1-005941b3bb74")
-		(property "Reference" "D298"
+		(property "Reference" "D11"
 			(at 128.27 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4244,27 +4244,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "93b7e34a-a83d-4bbc-aa95-164ed55d7a75")
+			(uuid "9843295f-d93a-4b6d-ac07-2f1e6e3280a6")
 		)
 		(pin "2"
-			(uuid "f9c3f7be-b23b-455a-bbf9-d3f9ee4fe2b6")
+			(uuid "63fc9d1a-1551-47fb-a922-d0961199e889")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D322")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D164")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D306")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D92")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D314")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D236")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D298")
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -4281,7 +4281,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "048e6070-0629-4d47-b4d8-1bc1cc39fe43")
-		(property "Reference" "D263"
+		(property "Reference" "D17"
 			(at 102.87 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4360,27 +4360,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "5b25be07-7f92-4e80-9a34-af4a75eb57d5")
+			(uuid "2bb0aa9d-f253-46f7-a8f0-f582666a4d14")
 		)
 		(pin "2"
-			(uuid "bd28c53b-c608-41ba-8314-70b6859cf0ed")
+			(uuid "928d0cdf-0ca7-4150-877a-236ff57c431c")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D287")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D147")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D271")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D75")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D279")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D219")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D263")
+					(reference "D17")
 					(unit 1)
 				)
 			)
@@ -4397,7 +4397,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0ad2e845-9aa5-4498-a276-3fc9a2e42516")
-		(property "Reference" "D203"
+		(property "Reference" "D38"
 			(at 166.37 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4476,27 +4476,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "1b41cdd0-e98b-45e3-9b91-e7cd84b4c28a")
+			(uuid "c866048c-c0f9-4738-9887-bed8816ca666")
 		)
 		(pin "2"
-			(uuid "16062a95-ef91-4c6f-8a6a-c1a8989011d0")
+			(uuid "d60a90ec-1026-4635-bb0a-9cba498524d0")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D228")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D194")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D211")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D122")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D220")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D266")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D203")
+					(reference "D38")
 					(unit 1)
 				)
 			)
@@ -4513,7 +4513,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0f65c24c-9b77-4215-a261-aad283b06506")
-		(property "Reference" "D301"
+		(property "Reference" "D14"
 			(at 166.37 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4592,27 +4592,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "f3f049d6-fce1-4998-ac34-7165c30c83ef")
+			(uuid "521ca95e-6cc7-48d1-be75-74ddb5feee49")
 		)
 		(pin "2"
-			(uuid "130c2253-3685-4a76-b321-e226b883be68")
+			(uuid "80db0977-5442-4412-af92-307bbaf28360")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D325")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D191")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D309")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D119")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D317")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D263")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D301")
+					(reference "D14")
 					(unit 1)
 				)
 			)
@@ -4629,7 +4629,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "11e423ba-8351-4657-9bf2-40f4a573b4e5")
-		(property "Reference" "D236"
+		(property "Reference" "D30"
 			(at 166.37 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4708,27 +4708,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "2055120d-4f19-4a57-87bc-c89b7ec63735")
+			(uuid "c367256d-9061-45b5-87dd-877531f562f5")
 		)
 		(pin "2"
-			(uuid "6b5297dd-d8a0-4177-98cc-87904705de0e")
+			(uuid "87ec5574-2fbc-494e-803c-015e4271983a")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D260")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D193")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D244")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D121")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D252")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D265")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D236")
+					(reference "D30")
 					(unit 1)
 				)
 			)
@@ -4745,7 +4745,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "120f09bf-8e32-4061-9fa2-05e1c2481642")
-		(property "Reference" "D232"
+		(property "Reference" "D26"
 			(at 115.57 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4824,27 +4824,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "6ec232dc-5b97-4bb8-8a92-47c413a0c76b")
+			(uuid "45a31c7b-a74b-4acd-8b3d-a2f688d627dd")
 		)
 		(pin "2"
-			(uuid "21ed7aa6-a6de-4c6f-ae43-4366f267f85d")
+			(uuid "f74b1c1f-aac1-4300-b47e-96a790baa322")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D256")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D157")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D240")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D85")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D248")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D229")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D232")
+					(reference "D26")
 					(unit 1)
 				)
 			)
@@ -4861,7 +4861,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "13011884-77c1-4e2a-843c-50d83ac244fe")
-		(property "Reference" "D166"
+		(property "Reference" "D41"
 			(at 102.87 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4940,27 +4940,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "0c2578e1-bd79-4d84-a5d4-6e876cc2a4e1")
+			(uuid "ffdd0f0b-b032-4403-9efa-95d97b3a0491")
 		)
 		(pin "2"
-			(uuid "a9f7e65d-0b61-419c-a775-d7e0b592c736")
+			(uuid "1e6cdbff-c733-4d32-85f4-602c3ff927b3")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D190")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D150")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D174")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D78")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D182")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D222")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D166")
+					(reference "D41")
 					(unit 1)
 				)
 			)
@@ -4977,7 +4977,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "14e364a7-b554-48df-b1ff-8e9591d74465")
-		(property "Reference" "D89"
+		(property "Reference" "D72"
 			(at 191.77 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5056,27 +5056,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "c0a83686-a419-482e-921a-281b1325707b")
+			(uuid "60f511b6-278b-410d-96ff-d680fd77f449")
 		)
 		(pin "2"
-			(uuid "cb9c466a-cc80-42fe-8dd4-e268fb0afaf1")
+			(uuid "4d1a41cb-95d0-4ca0-aa50-d4e63ce1cba6")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D101")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D216")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D93")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D144")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D97")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D288")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D89")
+					(reference "D72")
 					(unit 1)
 				)
 			)
@@ -5093,7 +5093,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1d0b614a-cbc0-4e6e-a31c-9546ebdc9952")
-		(property "Reference" "D269"
+		(property "Reference" "D23"
 			(at 179.07 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5172,27 +5172,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "484ca1b5-78d8-4b00-9d4b-8d5f4fdc6395")
+			(uuid "3f13c8bb-02b9-4d21-a711-7d0a84e84c3b")
 		)
 		(pin "2"
-			(uuid "10824bd5-e4c1-4553-852c-b86cf4c6894b")
+			(uuid "c71520df-2498-4d5f-b5d5-75034773fc2b")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D294")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D201")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D277")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D129")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D285")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D273")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D269")
+					(reference "D23")
 					(unit 1)
 				)
 			)
@@ -5209,7 +5209,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "23df4598-ac14-4a50-b975-f50dfaa96fc8")
-		(property "Reference" "D107"
+		(property "Reference" "D62"
 			(at 166.37 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5288,27 +5288,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "174984f1-d2d0-498f-8766-431b00a7a7bd")
+			(uuid "9c6795c0-79eb-42d2-bc1d-a186cca6c491")
 		)
 		(pin "2"
-			(uuid "83f6976a-425f-4dfc-bceb-37a423b8d841")
+			(uuid "fe90a7f4-d263-4bc4-952a-3ed1b16dd688")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D131")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D197")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D115")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D125")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D123")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D269")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D107")
+					(reference "D62")
 					(unit 1)
 				)
 			)
@@ -5325,7 +5325,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2c97dbcf-a7a4-4b45-8e43-bd94aad3dbe0")
-		(property "Reference" "D237"
+		(property "Reference" "D31"
 			(at 179.07 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5404,27 +5404,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "89450a68-822a-4c97-b2c3-a7e432cb7289")
+			(uuid "85521ec8-0656-4a47-88b1-42747ca6273f")
 		)
 		(pin "2"
-			(uuid "ec48e57b-dec1-427b-82dd-30cedd905c24")
+			(uuid "445a556f-fe21-4ccb-b519-458192ce0fbb")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D261")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D202")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D245")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D130")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D253")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D274")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D237")
+					(reference "D31")
 					(unit 1)
 				)
 			)
@@ -5441,7 +5441,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2d3a07d6-807d-4444-8e0a-c54b64473e56")
-		(property "Reference" "D170"
+		(property "Reference" "D45"
 			(at 153.67 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5520,27 +5520,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "0b89c2de-b46b-4921-85ad-953cacaaf6bf")
+			(uuid "d8db0361-aa20-4b48-bfd7-5dba751a1b6e")
 		)
 		(pin "2"
-			(uuid "816ff378-4102-4513-94d6-99db37ae926b")
+			(uuid "3e2a7a3f-21fd-410b-a6b8-a4788c238fdc")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D194")
-					(unit 1)
-				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D178")
-					(unit 1)
-				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
 					(reference "D186")
 					(unit 1)
 				)
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D114")
+					(unit 1)
+				)
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D258")
+					(unit 1)
+				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D170")
+					(reference "D45")
 					(unit 1)
 				)
 			)
@@ -5557,7 +5557,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "2fdb7341-91a0-4341-9291-c475b5d94115")
-		(property "Reference" "D234"
+		(property "Reference" "D28"
 			(at 140.97 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5636,27 +5636,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "8d69a0d5-c877-4499-b204-e104189db3a7")
+			(uuid "4c6e1ad5-8bac-405e-92a2-c36cc7543eed")
 		)
 		(pin "2"
-			(uuid "ed276824-9732-49aa-836f-d0f010600dd6")
+			(uuid "0a65d8c4-f92d-48e2-9836-4480cc3615f0")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D258")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D175")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D242")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D103")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D250")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D247")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D234")
+					(reference "D28")
 					(unit 1)
 				)
 			)
@@ -5673,7 +5673,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "303773f6-e875-412c-9ce0-6fe02e8778a2")
-		(property "Reference" "D200"
+		(property "Reference" "D35"
 			(at 128.27 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5752,27 +5752,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "f4b45d96-4639-4616-b682-e291895fb3c1")
+			(uuid "64249a71-d31e-4109-a694-11eb21c9ed18")
 		)
 		(pin "2"
-			(uuid "4266b313-0487-45f1-b2b7-f432a0215fd4")
+			(uuid "c3a36bbe-33d7-4fa4-96d3-470a619db33c")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D225")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D167")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D208")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D95")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D216")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D239")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D200")
+					(reference "D35")
 					(unit 1)
 				)
 			)
@@ -5789,7 +5789,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "33dc79e0-0d7a-4241-94f7-396f91bb6161")
-		(property "Reference" "D265"
+		(property "Reference" "D19"
 			(at 128.27 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5868,27 +5868,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "f9bb3060-198b-49a4-b879-b78851c9562d")
+			(uuid "a1d884ea-aab0-439a-91ec-2efca1d0b8b3")
 		)
 		(pin "2"
-			(uuid "2d2a1101-b7d5-495e-b486-a1bbe2b89142")
+			(uuid "9592135b-85f2-4b3e-873f-c4a51ed1c069")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D290")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D165")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D273")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D93")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D281")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D237")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D265")
+					(reference "D19")
 					(unit 1)
 				)
 			)
@@ -5905,7 +5905,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "36ed0b75-89ac-4819-b1fc-0e6376a0290c")
-		(property "Reference" "D139"
+		(property "Reference" "D54"
 			(at 166.37 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5984,27 +5984,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "a0a759c6-da19-48b4-862e-4e83c898f2cd")
+			(uuid "74474a25-f2d8-4078-b324-ea0ecac345a2")
 		)
 		(pin "2"
-			(uuid "7e576f9d-9a8f-490e-a65d-316f5438d2cb")
+			(uuid "4de53a8f-45e3-4904-8213-91d86e8c7f07")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D163")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D196")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D147")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D124")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D155")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D268")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D139")
+					(reference "D54")
 					(unit 1)
 				)
 			)
@@ -6021,7 +6021,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "39503a9d-3a1a-41a1-ae9b-3fef4a753b7c")
-		(property "Reference" "D46"
+		(property "Reference" "D66"
 			(at 115.57 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6100,27 +6100,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "6d299dbb-c556-4418-a1b5-84f97174e1bd")
+			(uuid "c0bd0cb9-f9d9-4393-a8b4-81c114cbd420")
 		)
 		(pin "2"
-			(uuid "ad4b2c32-71cd-4105-80bd-e6b81e5b72ef")
+			(uuid "3a70856c-e1c6-4db0-beb9-b309c8d8051c")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D83")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D162")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D47")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D90")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D48")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D234")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D46")
+					(reference "D66")
 					(unit 1)
 				)
 			)
@@ -6137,7 +6137,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "3f52e349-64dd-49c3-b55e-7cc4647fea22")
-		(property "Reference" "D169"
+		(property "Reference" "D44"
 			(at 140.97 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6216,27 +6216,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "e041d2fa-71f8-42c4-8db7-e11920f3fac4")
+			(uuid "bbd76068-97cd-49d3-8969-7b18e60915db")
 		)
 		(pin "2"
-			(uuid "56bf66dc-312f-4161-a867-8ff02852dc5c")
+			(uuid "57480573-dc92-44bb-8d27-3c5f8e9d805c")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D193")
-					(unit 1)
-				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
 					(reference "D177")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D185")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D105")
+					(unit 1)
+				)
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D249")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D169")
+					(reference "D44")
 					(unit 1)
 				)
 			)
@@ -6253,7 +6253,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "433b2178-da2e-4af5-97dd-5ceb1f1f0517")
-		(property "Reference" "D77"
+		(property "Reference" "D68"
 			(at 140.97 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6332,27 +6332,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "d2b7b6a1-b9dc-46aa-b198-93b4a183147f")
+			(uuid "a89d3826-99d5-42ae-bce0-ad87344f6023")
 		)
 		(pin "2"
-			(uuid "ee6c53d5-3a8e-4963-b9a7-7b9d4c082ff3")
+			(uuid "27f6013a-b6bc-449e-af90-3886f14398ff")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D85")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D180")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D79")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D108")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D81")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D252")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D77")
+					(reference "D68")
 					(unit 1)
 				)
 			)
@@ -6369,7 +6369,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "44d7f51f-5d1d-4ff5-a94f-c55ced0fa199")
-		(property "Reference" "D138"
+		(property "Reference" "D53"
 			(at 153.67 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6448,27 +6448,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "5ac96c02-63e3-4df3-a934-16a5fad7fe55")
+			(uuid "94fc7354-11a1-4b3e-a890-f99368c9391c")
 		)
 		(pin "2"
-			(uuid "36530958-739b-4554-9094-c07a9bbc51c5")
+			(uuid "6c3bee29-77d2-47eb-877e-2a0ee0d26cf7")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D162")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D187")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D146")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D115")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D154")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D259")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D138")
+					(reference "D53")
 					(unit 1)
 				)
 			)
@@ -6485,7 +6485,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "48a5ca7b-644c-4bfb-b243-1785c4d64e0d")
-		(property "Reference" "D109"
+		(property "Reference" "D64"
 			(at 191.77 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6564,27 +6564,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "06a85bd4-bfcd-4783-948a-e108653ec03c")
+			(uuid "66c6a744-1b62-4b59-870b-6f2bfa5f00c9")
 		)
 		(pin "2"
-			(uuid "7aef75f4-7b6f-4640-8458-d029f5394739")
+			(uuid "b03af02e-3e3c-4d49-aacf-707811b1a4dd")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D133")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D215")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D117")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D143")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D125")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D287")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D109")
+					(reference "D64")
 					(unit 1)
 				)
 			)
@@ -6601,7 +6601,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "4af7564a-7d54-441d-8513-9e4ace045c69")
-		(property "Reference" "D86"
+		(property "Reference" "D69"
 			(at 153.67 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6680,27 +6680,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "012cf263-1189-4044-8a57-2e80332b6a12")
+			(uuid "e0e20f16-d54c-4ab4-b0c1-3dea2a022c1b")
 		)
 		(pin "2"
-			(uuid "6a5c38cd-690b-4368-8f24-d3ea544bb12a")
+			(uuid "503c7425-d78d-4d6c-876f-b74108e94fe5")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D98")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D189")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D90")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D117")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D94")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D261")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D86")
+					(reference "D69")
 					(unit 1)
 				)
 			)
@@ -6717,7 +6717,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5191d809-c108-41b3-a427-28fdb6bdb807")
-		(property "Reference" "D108"
+		(property "Reference" "D63"
 			(at 179.07 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6796,27 +6796,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "6241a3a4-0346-4c7c-aca7-d1beb1c62702")
+			(uuid "266ed74e-cb50-4639-8f87-aa108045d007")
 		)
 		(pin "2"
-			(uuid "48a042f9-c3ff-4886-8427-7fe18998bbaa")
+			(uuid "3e4b0415-3590-4b36-8a29-bced597fd334")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D132")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D206")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D116")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D134")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D124")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D278")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D108")
+					(reference "D63")
 					(unit 1)
 				)
 			)
@@ -6833,7 +6833,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "51f25fe1-718f-45fc-9631-3ac2485f79b9")
-		(property "Reference" "D233"
+		(property "Reference" "D27"
 			(at 128.27 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6912,27 +6912,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "497b064e-0d09-4ad2-ba33-4e253c983b8f")
+			(uuid "56c4e5f1-5441-4fd2-8602-585ee94809b3")
 		)
 		(pin "2"
-			(uuid "ea83f68b-ace7-458f-85ea-19e967eb243c")
+			(uuid "b6957e94-8642-4c94-b57b-e583e132e798")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D257")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D166")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D241")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D94")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D249")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D238")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D233")
+					(reference "D27")
 					(unit 1)
 				)
 			)
@@ -6949,7 +6949,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "54c08bf5-4fcb-4a84-93ab-028643a2a333")
-		(property "Reference" "D76"
+		(property "Reference" "D67"
 			(at 128.27 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7028,27 +7028,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "d693b6b8-04bd-40b8-841f-3ee4c6f0e489")
+			(uuid "545c72e9-85e8-4589-ba5a-d51e5cbbd1f9")
 		)
 		(pin "2"
-			(uuid "534764b1-0506-462a-9382-6330b298770c")
+			(uuid "1ccb9a39-f027-47d0-8709-c9f71add0f4f")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D84")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D171")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D78")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D99")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D80")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D243")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D76")
+					(reference "D67")
 					(unit 1)
 				)
 			)
@@ -7065,7 +7065,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "54dd4a3a-51b3-49ff-9b76-86a22ae4302d")
-		(property "Reference" "D264"
+		(property "Reference" "D18"
 			(at 115.57 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7144,27 +7144,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "3d2005a2-4c53-4fec-b83e-5695b9149172")
+			(uuid "e263ceeb-1f46-443b-888b-d7a4ec4fcefa")
 		)
 		(pin "2"
-			(uuid "40719c59-4d29-4a13-a5a3-5a8e993f5083")
+			(uuid "05490ef0-ec07-4922-b729-a85fec0a7b2a")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D288")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D156")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D272")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D84")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D280")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D228")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D264")
+					(reference "D18")
 					(unit 1)
 				)
 			)
@@ -7181,7 +7181,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "55d9df04-4c61-4ffc-8fb0-22469ab201c4")
-		(property "Reference" "D173"
+		(property "Reference" "D48"
 			(at 191.77 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7260,27 +7260,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "b3b90745-d679-4f6b-83da-f3d26335e7ec")
+			(uuid "d14cb7cf-c4b4-46dc-8af9-7c122d287fe4")
 		)
 		(pin "2"
-			(uuid "47f795e8-f6fe-4838-bbc1-b345c09c4e0b")
+			(uuid "347d4fd7-ace1-40aa-a845-a2bdc9266959")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D197")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D213")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D181")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D141")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D189")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D285")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D173")
+					(reference "D48")
 					(unit 1)
 				)
 			)
@@ -7297,7 +7297,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "584d89a0-c98d-4b0a-bd8e-64a276ff8c5c")
-		(property "Reference" "D41"
+		(property "Reference" "D1"
 			(at 102.87 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7376,27 +7376,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "5a9eec99-0618-42a7-91b4-d3dcca239dbf")
+			(uuid "9672a1f2-2208-453e-b729-2ecc0204ac97")
 		)
 		(pin "2"
-			(uuid "a1a08159-1899-4d95-a5aa-65df49efa499")
+			(uuid "6af8abc4-9770-4528-a6fe-a2c0fdc43807")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D145")
+					(unit 1)
+				)
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D73")
+					(unit 1)
+				)
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
 					(reference "D217")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D33")
-					(unit 1)
-				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D289")
-					(unit 1)
-				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D41")
+					(reference "D1")
 					(unit 1)
 				)
 			)
@@ -7413,7 +7413,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "586a3fe0-43bb-4ab0-9eaf-638656dc98f8")
-		(property "Reference" "D300"
+		(property "Reference" "D13"
 			(at 153.67 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7492,27 +7492,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "d3bacd35-06a1-45c7-9f6b-202204da78c3")
+			(uuid "e007bd2c-7d26-4790-8e3e-fdb169c784a3")
 		)
 		(pin "2"
-			(uuid "df48bd82-154f-4ff0-985f-9a54094c8c21")
+			(uuid "ac468ef1-4121-4915-b784-ef940785bc3b")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D324")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D182")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D308")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D110")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D316")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D254")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D300")
+					(reference "D13")
 					(unit 1)
 				)
 			)
@@ -7529,7 +7529,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5b51029e-1dd7-4a77-87c5-329420e8df3c")
-		(property "Reference" "D104"
+		(property "Reference" "D59"
 			(at 128.27 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7608,27 +7608,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "7165f1b4-6bd4-476a-a418-24841c3de76b")
+			(uuid "7e915e39-daf4-46d5-be52-c10b1b5073db")
 		)
 		(pin "2"
-			(uuid "8ecb0e16-a0dc-4f70-b3ea-a8687b1ee9dc")
+			(uuid "75477d93-dbee-4d8b-b212-97d4141540ab")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D128")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D170")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D112")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D98")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D120")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D242")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D104")
+					(reference "D59")
 					(unit 1)
 				)
 			)
@@ -7645,7 +7645,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e134fab-1aae-4d39-b3e3-e97806e6efc9")
-		(property "Reference" "D299"
+		(property "Reference" "D12"
 			(at 140.97 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7724,27 +7724,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "4244c6df-be19-4bff-a333-81073d46493b")
+			(uuid "668599dd-9c6f-4835-b7ef-c428ec11e440")
 		)
 		(pin "2"
-			(uuid "154db24d-4cea-43d1-afbb-a239389b55fb")
+			(uuid "77402d8b-2299-4406-92d8-c1b0603a32e2")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D323")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D173")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D307")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D101")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D315")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D245")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D299")
+					(reference "D12")
 					(unit 1)
 				)
 			)
@@ -7761,7 +7761,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5e2f27bb-c32d-40f2-9914-2031f972e32b")
-		(property "Reference" "D62"
+		(property "Reference" "D7"
 			(at 179.07 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7840,27 +7840,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "4c8032b0-45da-413d-bb59-949b08aea254")
+			(uuid "fad3a914-6cc2-4afc-8de0-b5a154402d30")
 		)
 		(pin "2"
-			(uuid "c222835d-01b0-4576-a7ff-6b4621dd86fa")
+			(uuid "b640a80b-c597-4c3d-a089-80680425bc86")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D74")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D199")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D66")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D127")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D70")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D271")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D62")
+					(reference "D7")
 					(unit 1)
 				)
 			)
@@ -7877,7 +7877,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "618f1639-4f39-4c55-8d5f-515090f93bd4")
-		(property "Reference" "D235"
+		(property "Reference" "D29"
 			(at 153.67 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7956,27 +7956,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "e56e6986-5aff-4b1e-9235-fe32f1da3443")
+			(uuid "71f419f2-649d-4372-a725-2a817647744b")
 		)
 		(pin "2"
-			(uuid "7e8c872a-2b8e-468c-ac79-05326f1c948e")
+			(uuid "5ee6f344-e78f-4979-aaf0-9f47ba4b5868")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D259")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D184")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D243")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D112")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D251")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D256")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D235")
+					(reference "D29")
 					(unit 1)
 				)
 			)
@@ -7993,7 +7993,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6209e5de-0ab5-4868-b613-f76b1d22b044")
-		(property "Reference" "D87"
+		(property "Reference" "D70"
 			(at 166.37 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8072,27 +8072,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "1f117da0-2707-4b91-92cb-c8fd01abd47c")
+			(uuid "f4ba9d33-603a-4a36-a8b9-6387fa7096e9")
 		)
 		(pin "2"
-			(uuid "1249577d-a1b0-401c-b45e-537a184e5bcd")
+			(uuid "ad481e71-3e47-4ee4-b853-d31928420f83")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D99")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D198")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D91")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D126")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D95")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D270")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D87")
+					(reference "D70")
 					(unit 1)
 				)
 			)
@@ -8109,7 +8109,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "642110ec-5b7f-4e50-a6f3-db679c1b3d48")
-		(property "Reference" "D171"
+		(property "Reference" "D46"
 			(at 166.37 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8188,27 +8188,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "647be994-1aa9-4a3e-918f-99a29d6426c4")
+			(uuid "bbea01e6-879e-4eda-a41f-337cb04eb25d")
 		)
 		(pin "2"
-			(uuid "8fcfd55c-cc05-4475-b665-324ee6fea58c")
+			(uuid "7066b4ba-4382-4bee-ae2d-068b46f3826b")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
 					(reference "D195")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D179")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D123")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D187")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D267")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D171")
+					(reference "D46")
 					(unit 1)
 				)
 			)
@@ -8225,7 +8225,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "64def234-9b0d-405e-895d-907df73cfd82")
-		(property "Reference" "D102"
+		(property "Reference" "D57"
 			(at 102.87 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8304,27 +8304,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "783cb238-0819-4b85-ad19-934cf215d395")
+			(uuid "54e564d2-4db3-4902-913c-4542ab1653fd")
 		)
 		(pin "2"
-			(uuid "53e79409-8da9-419d-83e9-99075db768dd")
+			(uuid "63746c3a-9bdf-4cab-8bcb-76924d746ea1")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D126")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D152")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D110")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D80")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D118")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D224")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D102")
+					(reference "D57")
 					(unit 1)
 				)
 			)
@@ -8341,7 +8341,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6878fd13-484f-48d6-bdb2-63f21c9d303e")
-		(property "Reference" "D201"
+		(property "Reference" "D36"
 			(at 140.97 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8420,27 +8420,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "dd3bd457-2e7f-4099-ae8f-e976a441e2ea")
+			(uuid "20c195d1-c3f6-459f-a505-82444cb584ba")
 		)
 		(pin "2"
-			(uuid "075401ab-a44c-444b-b4dd-7516e6250edd")
+			(uuid "9db37d85-5bd6-4798-bc09-8165659ef532")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D226")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D176")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D209")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D104")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D218")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D248")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D201")
+					(reference "D36")
 					(unit 1)
 				)
 			)
@@ -8457,7 +8457,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6d45dbf7-258e-408e-9dc0-78e5d6606058")
-		(property "Reference" "D60"
+		(property "Reference" "D5"
 			(at 153.67 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8536,27 +8536,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "ebeb6890-4dc5-4e36-b7c3-2b5dd6ca056b")
+			(uuid "93ac0c2b-31b6-4b89-aac3-0e4283415237")
 		)
 		(pin "2"
-			(uuid "05070a7d-4cd8-4bfe-b2e3-61714cbaa9c0")
+			(uuid "362684eb-792c-417c-81d7-b296d3c35ba2")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D72")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D181")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D64")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D109")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D68")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D253")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D60")
+					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -8573,7 +8573,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6e10329e-3c31-4ba9-9866-7ef4234d387f")
-		(property "Reference" "D136"
+		(property "Reference" "D51"
 			(at 128.27 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8652,27 +8652,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "6b16845f-790a-4a50-9835-44ad9974ec2f")
+			(uuid "735aa694-26f7-4f8b-99de-ad087fa995a2")
 		)
 		(pin "2"
-			(uuid "dca372f4-4298-456e-a305-39f629fd6719")
+			(uuid "8667031b-833f-46dc-8935-57f25db0fb10")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D160")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D169")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D144")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D97")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D152")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D241")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D136")
+					(reference "D51")
 					(unit 1)
 				)
 			)
@@ -8689,7 +8689,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "71c1371e-002f-4e5c-b78c-2d13fba0b5d3")
-		(property "Reference" "D202"
+		(property "Reference" "D37"
 			(at 153.67 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8768,27 +8768,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "515136d6-8c48-4b7d-a3cb-4a5b81f13e30")
+			(uuid "9bea936f-7651-4180-97bd-e5cee676f4ff")
 		)
 		(pin "2"
-			(uuid "13183349-d714-4e42-93ed-2e8e7aec669f")
+			(uuid "1c1efe8d-0eed-45cb-938a-9bb298b89888")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D227")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D185")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D210")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D113")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D219")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D257")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D202")
+					(reference "D37")
 					(unit 1)
 				)
 			)
@@ -8805,7 +8805,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "72eb4a1c-6b50-4250-9f84-d77a35c6b16e")
-		(property "Reference" "D231"
+		(property "Reference" "D25"
 			(at 102.87 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8884,27 +8884,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "6a0d8e0b-d4dc-4dd7-80b5-255bb70a3ba1")
+			(uuid "efb7e9aa-a776-4ed8-9500-a69b0c754460")
 		)
 		(pin "2"
-			(uuid "47aa5ed6-2fe2-4f19-a1b7-be9af93b74c6")
+			(uuid "4c740a5a-957f-4a2f-a560-1d5247eeb8b0")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D255")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D148")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D239")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D76")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D247")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D220")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D231")
+					(reference "D25")
 					(unit 1)
 				)
 			)
@@ -8921,7 +8921,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "732bf6ef-f63a-4cb8-ae75-b88c89e1e246")
-		(property "Reference" "D268"
+		(property "Reference" "D22"
 			(at 166.37 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9000,27 +9000,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "17681478-24e8-4d1c-86f8-829a55b624b4")
+			(uuid "9faa6f7a-80be-4814-a0ef-3890ee6dfa07")
 		)
 		(pin "2"
-			(uuid "6fd6fb74-ffb0-494c-b667-05c68fe1906a")
+			(uuid "0b56b5bd-f3db-431c-8bd5-d6326a2d05bf")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D293")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D192")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D276")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D120")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D284")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D264")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D268")
+					(reference "D22")
 					(unit 1)
 				)
 			)
@@ -9037,7 +9037,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "75238680-053e-46e6-a489-01e4f44ad464")
-		(property "Reference" "D42"
+		(property "Reference" "D65"
 			(at 102.87 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9116,27 +9116,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "36e8ef67-93c6-43d2-a3e7-3a8fe7d782ed")
+			(uuid "30238f94-345e-4903-b48b-4452eb640eb7")
 		)
 		(pin "2"
-			(uuid "931222a3-e7d4-49ad-8da5-7d565429f12c")
+			(uuid "360c0f15-4ce0-483e-b9dd-2c721d24dfc2")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D82")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D153")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D43")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D81")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D44")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D225")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D42")
+					(reference "D65")
 					(unit 1)
 				)
 			)
@@ -9153,7 +9153,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7eb65fb8-f1e5-4aac-b778-affa721e25b3")
-		(property "Reference" "D134"
+		(property "Reference" "D49"
 			(at 102.87 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9232,27 +9232,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "4884545b-7980-4528-91a0-1c031591b44d")
+			(uuid "7fbe76db-5b4b-4321-acf9-1d229c6a461c")
 		)
 		(pin "2"
-			(uuid "1d9f9863-e483-4479-94e9-af0029f8bf14")
+			(uuid "6e95a75a-0076-46e0-8fa4-52386d36ba26")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D158")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D151")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D142")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D79")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D150")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D223")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D134")
+					(reference "D49")
 					(unit 1)
 				)
 			)
@@ -9269,7 +9269,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7f37873c-e152-4a5d-b6ed-6c8b75c3b843")
-		(property "Reference" "D63"
+		(property "Reference" "D8"
 			(at 191.77 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9348,27 +9348,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "e55c35f0-ab66-42a4-95a3-9b136b9b318c")
+			(uuid "4350e6af-a737-4b17-8ceb-6135ebfbec44")
 		)
 		(pin "2"
-			(uuid "713d6d55-a599-4152-bf71-fca00e519873")
+			(uuid "e6fef741-fff6-40a1-bb5f-c440202215c0")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D75")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D208")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D67")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D136")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D71")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D280")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D63")
+					(reference "D8")
 					(unit 1)
 				)
 			)
@@ -9385,7 +9385,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "802d7ddf-2076-40c4-8f4a-a954a2573f3c")
-		(property "Reference" "D52"
+		(property "Reference" "D3"
 			(at 128.27 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9464,27 +9464,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "a75a1154-672c-4949-b5c8-f86661120d96")
+			(uuid "d497736a-b4fb-4133-b00e-563cc3f60468")
 		)
 		(pin "2"
-			(uuid "058a63be-c2ff-416b-a2cf-17fc6c1ec4aa")
+			(uuid "fcd35451-0c5e-4ee6-b276-a1774c984527")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D58")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D163")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D54")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D91")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D56")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D235")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D52")
+					(reference "D3")
 					(unit 1)
 				)
 			)
@@ -9501,7 +9501,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8056dd23-c7ef-4b6c-8ff2-bf09ca5e4d0d")
-		(property "Reference" "D61"
+		(property "Reference" "D6"
 			(at 166.37 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9580,27 +9580,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "dde049eb-50c8-4ef0-95ef-9233bee8430d")
+			(uuid "f045540b-aafa-486d-8ff5-df163f332cad")
 		)
 		(pin "2"
-			(uuid "f18a91bb-4dc1-44bf-9506-0a2c18e49104")
+			(uuid "8ea88e48-9f30-4d4c-a6a1-68562172a9c9")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D73")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D190")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D65")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D118")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D69")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D262")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D61")
+					(reference "D6")
 					(unit 1)
 				)
 			)
@@ -9617,7 +9617,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "868e795a-7c87-4300-8d70-06f9e9757185")
-		(property "Reference" "D140"
+		(property "Reference" "D55"
 			(at 179.07 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9696,27 +9696,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "71008f17-b3a0-4dc0-b7e5-706e483d91a6")
+			(uuid "7c9f5384-7ad3-4a3a-8b57-46a2219c3357")
 		)
 		(pin "2"
-			(uuid "ce5fa336-443c-4af2-b1d8-613819a7d38e")
+			(uuid "92239090-d782-4bbb-9ab8-a9644890caf8")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D164")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D205")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D148")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D133")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D156")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D277")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D140")
+					(reference "D55")
 					(unit 1)
 				)
 			)
@@ -9733,7 +9733,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8e18ea57-5520-487d-824f-f15cca840e62")
-		(property "Reference" "D141"
+		(property "Reference" "D56"
 			(at 191.77 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9812,27 +9812,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "384ce9a9-2528-48fc-9eae-2d707ca811fd")
+			(uuid "6b5e04aa-ee97-4335-bb1c-d0d4911f8dd5")
 		)
 		(pin "2"
-			(uuid "c164a68b-8135-418e-9087-35eb65a7a59e")
+			(uuid "003546f8-2fd9-4501-baae-203c3079620d")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D165")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D214")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D149")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D142")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D157")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D286")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D141")
+					(reference "D56")
 					(unit 1)
 				)
 			)
@@ -9849,7 +9849,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8ee7e51e-d9d8-42b1-ab75-85b4741e96cb")
-		(property "Reference" "D172"
+		(property "Reference" "D47"
 			(at 179.07 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9928,27 +9928,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "bb9e33d0-abcd-4eb7-bf94-67a73f38ac4b")
+			(uuid "2f0646af-c113-42bc-a834-9cf4dd7f1da5")
 		)
 		(pin "2"
-			(uuid "1c15fedc-9f88-4705-b8c4-21bfb0fdaf9b")
+			(uuid "51bf9060-f8c2-499b-983a-cdad5dfd910e")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D196")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D204")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D180")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D132")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D188")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D276")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D172")
+					(reference "D47")
 					(unit 1)
 				)
 			)
@@ -9965,7 +9965,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8f590b6f-0d6f-4e0c-9796-154e072302c3")
-		(property "Reference" "D238"
+		(property "Reference" "D32"
 			(at 191.77 80.01 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10044,27 +10044,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "53e7e93f-7897-4bc5-9eb6-4e7ad9b522fa")
+			(uuid "9167e5e3-ad16-4859-b98e-af8b17209ee1")
 		)
 		(pin "2"
-			(uuid "4b12e1a2-4eca-44ce-b8a7-0846776590af")
+			(uuid "941c3f4b-6462-4c80-8eb9-35bad8912231")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D262")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D211")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D246")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D139")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D254")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D283")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D238")
+					(reference "D32")
 					(unit 1)
 				)
 			)
@@ -10081,7 +10081,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "91d691d7-4ca2-4596-bbbe-bf2017e41119")
-		(property "Reference" "D205"
+		(property "Reference" "D40"
 			(at 191.77 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10160,27 +10160,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "7bbcfbf1-a79f-4f70-a5bb-9c5091f1fa92")
+			(uuid "a6c32094-9efd-418b-a253-ed32ed153a21")
 		)
 		(pin "2"
-			(uuid "41f93630-735a-42a2-b681-9d1625ee62db")
+			(uuid "1b7863a9-08b5-4247-aad6-c82df8ff054b")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D230")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D212")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D213")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D140")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D222")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D284")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D205")
+					(reference "D40")
 					(unit 1)
 				)
 			)
@@ -10197,7 +10197,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9946d1d4-83dd-4647-89d6-c0dde87c5239")
-		(property "Reference" "D167"
+		(property "Reference" "D42"
 			(at 115.57 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10276,27 +10276,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "0606ca5e-257c-42bd-b328-52c5c078afee")
+			(uuid "54f258ce-3d1e-4a88-b128-326cb0431192")
 		)
 		(pin "2"
-			(uuid "ae4ee817-0f94-4dfc-b21c-985e43293e88")
+			(uuid "987a7f68-aea2-40f0-bf1e-e25ccdcf974d")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D191")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D159")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D175")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D87")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D183")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D231")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D167")
+					(reference "D42")
 					(unit 1)
 				)
 			)
@@ -10313,7 +10313,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "99f4a893-970d-41ce-8264-b1e054eb172e")
-		(property "Reference" "D88"
+		(property "Reference" "D71"
 			(at 179.07 143.51 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10392,27 +10392,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "0fca9441-0bfe-40c7-a4ef-d95744f964cc")
+			(uuid "0879a1dd-9ec1-4dff-aee9-624a4721ad46")
 		)
 		(pin "2"
-			(uuid "4b1ee955-b272-4af3-92cb-18c34b177f1e")
+			(uuid "c297f4e1-e725-49d4-b60a-f42b1b422298")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D100")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D207")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D92")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D135")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D96")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D279")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D88")
+					(reference "D71")
 					(unit 1)
 				)
 			)
@@ -10429,7 +10429,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9a52f03b-df67-4bb6-8f31-134b2ab43b01")
-		(property "Reference" "D137"
+		(property "Reference" "D52"
 			(at 140.97 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10508,27 +10508,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "cc758c0e-eb96-4851-9f2b-9cdaafe3f6c5")
+			(uuid "e160cd7e-8166-49cc-ae3a-2c3b6aacef57")
 		)
 		(pin "2"
-			(uuid "801bd33e-5225-479a-a55d-f19eee45d06d")
+			(uuid "b912bb15-2435-4720-be28-0f8309a8045e")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D161")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D178")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D145")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D106")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D153")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D250")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D137")
+					(reference "D52")
 					(unit 1)
 				)
 			)
@@ -10545,7 +10545,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9cdc32f6-755b-467b-8b89-66842889d836")
-		(property "Reference" "D266"
+		(property "Reference" "D20"
 			(at 140.97 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10624,27 +10624,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "58ea4357-d762-4186-93a8-c147dfa484b1")
+			(uuid "e7a54790-cb58-4866-b689-298bdf436adb")
 		)
 		(pin "2"
-			(uuid "d712dbc5-2316-4850-beec-f02c1560d75a")
+			(uuid "80a424cc-d9a5-4821-a056-ec1bd11ef0b1")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D291")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D174")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D274")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D102")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D282")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D246")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D266")
+					(reference "D20")
 					(unit 1)
 				)
 			)
@@ -10661,7 +10661,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9e14d7a8-32a9-48e2-837a-043298bc39f9")
-		(property "Reference" "D204"
+		(property "Reference" "D39"
 			(at 179.07 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10740,27 +10740,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "deecbea7-72c5-44a2-aed8-06d559e21875")
+			(uuid "ae4e606f-4331-4b17-8953-1b0019ca5873")
 		)
 		(pin "2"
-			(uuid "aa023281-baa1-4bdb-96d7-c63b5bf4ff6f")
+			(uuid "a2e08729-6762-4aa0-8aea-1c82f713f33a")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D229")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D203")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D212")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D131")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D221")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D275")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D204")
+					(reference "D39")
 					(unit 1)
 				)
 			)
@@ -10777,7 +10777,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3343611-2478-47a4-ad5a-730d34cbb5a6")
-		(property "Reference" "D296"
+		(property "Reference" "D9"
 			(at 102.87 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10856,27 +10856,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "237940b3-f1a0-44d9-bd65-a133fdc89e00")
+			(uuid "37672bad-dcd0-4358-84f5-3609a0a8e177")
 		)
 		(pin "2"
-			(uuid "400f5858-aab9-4455-bf8c-27dd9d69d216")
+			(uuid "14019e36-7497-407b-942b-c06c5d889254")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D320")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D146")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D304")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D74")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D312")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D218")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D296")
+					(reference "D9")
 					(unit 1)
 				)
 			)
@@ -10893,7 +10893,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "afa9b581-729d-4c41-8032-43f411c849cb")
-		(property "Reference" "D105"
+		(property "Reference" "D60"
 			(at 140.97 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10972,27 +10972,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "f63399ae-85b0-4195-b04d-125256cc0590")
+			(uuid "a7118e11-df81-4e64-b907-6bc5e80a1fed")
 		)
 		(pin "2"
-			(uuid "9df4d797-08f5-4a5a-870e-c5d4de36068e")
+			(uuid "095f4d03-b120-424a-a54e-c3d2509e5e62")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D129")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D179")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D113")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D107")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D121")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D251")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D105")
+					(reference "D60")
 					(unit 1)
 				)
 			)
@@ -11009,7 +11009,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ba1438f7-fe27-4f73-9e2d-054902d1cb17")
-		(property "Reference" "D199"
+		(property "Reference" "D34"
 			(at 115.57 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11088,27 +11088,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "10ab121d-6adc-42c8-af6d-f58beca1a3cc")
+			(uuid "a8ffae1a-30a3-479c-b9cf-06bcb1074fa1")
 		)
 		(pin "2"
-			(uuid "f9595bac-ce5c-46b3-9c2e-d867f87f966c")
+			(uuid "80eea22b-1a74-4e60-8790-854b6d01caac")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D224")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D158")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D207")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D86")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D215")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D230")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D199")
+					(reference "D34")
 					(unit 1)
 				)
 			)
@@ -11125,7 +11125,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c2ec9367-f3b1-4abb-8d81-c81c52d01257")
-		(property "Reference" "D168"
+		(property "Reference" "D43"
 			(at 128.27 105.41 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11204,27 +11204,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "3494e98f-cc17-4aa1-83fa-7b9b822e948e")
+			(uuid "4cc4e2bc-aacb-4e1b-83dd-90fb58ea2e99")
 		)
 		(pin "2"
-			(uuid "1ca43b5f-0aa6-42e6-9b56-970ccb6aeb94")
+			(uuid "8c4cda09-6280-40b9-9e1d-889e1e1f27a1")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D192")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D168")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D176")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D96")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D184")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D240")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D168")
+					(reference "D43")
 					(unit 1)
 				)
 			)
@@ -11241,7 +11241,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c3825001-2986-4499-9673-dcc141008ea8")
-		(property "Reference" "D303"
+		(property "Reference" "D16"
 			(at 191.77 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11320,27 +11320,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "25b18efa-71b9-42a0-b669-eb926b512f2d")
+			(uuid "a2266243-a26e-48d3-83b3-1ea05e249114")
 		)
 		(pin "2"
-			(uuid "b80e8d8f-b4e1-4538-ba34-00c3bcf83325")
+			(uuid "8d685e26-a6b8-4737-ab2c-37ac1cb186b7")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D327")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D209")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D311")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D137")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D319")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D281")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D303")
+					(reference "D16")
 					(unit 1)
 				)
 			)
@@ -11357,7 +11357,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c5118784-7d31-482d-9407-f1198265f15d")
-		(property "Reference" "D45"
+		(property "Reference" "D2"
 			(at 115.57 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11436,27 +11436,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "fc8d7d2e-8e31-42a9-bde5-5b31d583ec8c")
+			(uuid "44966db5-bbd1-4a67-ae77-cd007356802c")
 		)
 		(pin "2"
-			(uuid "a8b4cc68-db59-43d6-8c2d-6911d5a11173")
+			(uuid "2f2928b9-166c-4b65-8ede-026985dac38c")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D51")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D154")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D49")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D82")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D50")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D226")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D45")
+					(reference "D2")
 					(unit 1)
 				)
 			)
@@ -11473,7 +11473,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d4306d38-d79e-4db9-aaf2-a9fb4892596b")
-		(property "Reference" "D270"
+		(property "Reference" "D24"
 			(at 191.77 67.31 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11552,27 +11552,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "9262674d-2876-499c-8101-afa17fd116dc")
+			(uuid "9c467b20-15fa-406d-9f2d-a6c67ffca11f")
 		)
 		(pin "2"
-			(uuid "99c39525-2550-4522-8a63-ef296b4b1311")
+			(uuid "941479d8-587e-482c-9fc4-f2fe4551356a")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D295")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D210")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D278")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D138")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D286")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D282")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D270")
+					(reference "D24")
 					(unit 1)
 				)
 			)
@@ -11589,7 +11589,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "d529a81d-2bc6-4683-bf26-be8ac5b0f293")
-		(property "Reference" "D106"
+		(property "Reference" "D61"
 			(at 153.67 130.81 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11668,27 +11668,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "8686667c-ea87-4d10-85af-e6da6e4e5969")
+			(uuid "e048320c-bb8f-48d2-864a-396b2218b6b9")
 		)
 		(pin "2"
-			(uuid "dbe632d0-7b77-4c0c-8137-adc768e53881")
+			(uuid "bcb9ce9f-4518-4c3f-a42a-16c34be6c416")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D130")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D188")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D114")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D116")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D122")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D260")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D106")
+					(reference "D61")
 					(unit 1)
 				)
 			)
@@ -11705,7 +11705,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "df8e4240-278e-475b-b8b2-fc6676844068")
-		(property "Reference" "D302"
+		(property "Reference" "D15"
 			(at 179.07 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11784,27 +11784,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "73256ba0-91ba-44ef-81b4-0985f4b05543")
+			(uuid "f87f4cf0-5ff8-4003-9d07-d8d2104b333d")
 		)
 		(pin "2"
-			(uuid "ef8b85d3-e17e-4837-86c3-93e1b3533ddb")
+			(uuid "d917d0ae-c04e-4033-8d03-513534565a73")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D326")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D200")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D310")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D128")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D318")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D272")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D302")
+					(reference "D15")
 					(unit 1)
 				)
 			)
@@ -11821,7 +11821,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e6e93c4a-f988-4c11-a0ee-ea16a3e28bc2")
-		(property "Reference" "D297"
+		(property "Reference" "D10"
 			(at 115.57 54.61 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11900,27 +11900,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "9a06294c-0ab1-4c2a-aa22-a654ab5f9cd6")
+			(uuid "2aee8a06-9206-48fc-a785-1f47fdb5e8b3")
 		)
 		(pin "2"
-			(uuid "cb952d84-a4cb-4222-bb9c-1db0a48788a0")
+			(uuid "02a6e681-fd71-4009-9454-d508162e814a")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D321")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D155")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D305")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D83")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D313")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D227")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D297")
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -11937,7 +11937,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e90dfe83-597d-4eb8-ade4-d6b3c96f1fa9")
-		(property "Reference" "D135"
+		(property "Reference" "D50"
 			(at 115.57 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12016,27 +12016,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "2c8a7688-ba25-4fc6-b5d4-ede7903f7b7f")
+			(uuid "2dadad6b-849e-4dd1-a270-6ccd7f1b5a5a")
 		)
 		(pin "2"
-			(uuid "80944c0e-89f6-4fdc-8e15-04cef4e1c509")
+			(uuid "b0c54bcf-fc48-4504-8e69-5ac8dd0a7160")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D159")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D160")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D143")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D88")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D151")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D232")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D135")
+					(reference "D50")
 					(unit 1)
 				)
 			)
@@ -12053,7 +12053,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fd15dbc8-1372-44d4-b0b8-4283005c2704")
-		(property "Reference" "D198"
+		(property "Reference" "D33"
 			(at 102.87 92.71 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12132,27 +12132,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "64c1ccfd-f06f-4f23-b9a2-d7c5daf7a53c")
+			(uuid "6a51d6a1-8aff-4e27-bb73-3dc01fc022c3")
 		)
 		(pin "2"
-			(uuid "18cb94a4-dc0a-4a93-bfdc-e0ec7c4b00de")
+			(uuid "4e6cff53-af27-479b-a6e9-a680128e5542")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D223")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D149")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D206")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D77")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D214")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D221")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D198")
+					(reference "D33")
 					(unit 1)
 				)
 			)
@@ -12169,7 +12169,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "fe8d3b5f-e3ac-4d05-ab50-d20ac81d103a")
-		(property "Reference" "D53"
+		(property "Reference" "D4"
 			(at 140.97 41.91 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12248,27 +12248,27 @@
 			)
 		)
 		(pin "1"
-			(uuid "2b2c04a2-d19a-44fe-b23d-1d7d48979ed8")
+			(uuid "594735f5-8b0f-485e-b3d7-a247307f2af1")
 		)
 		(pin "2"
-			(uuid "f550eb23-5b62-486e-901f-4538b575ebad")
+			(uuid "2a87b68f-bf3b-41b2-81b0-e09cdcbf9e40")
 		)
 		(instances
 			(project "Business-Card"
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/14f26a16-0fb3-4b6f-a3ab-96f6cf869fe6"
-					(reference "D59")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/2565bce9-38cf-4a96-ba37-c0ec70f241ac"
+					(reference "D172")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/7217ec59-69f5-4f25-947c-2cefcaef3b95"
-					(reference "D55")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/63abeafd-c3ee-433d-823b-d54afad80476"
+					(reference "D100")
 					(unit 1)
 				)
-				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/a261f9ee-dc1b-4df2-9373-5dc688525304"
-					(reference "D57")
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/be8fc993-10ef-4b4a-9bba-cf09699b3ea0"
+					(reference "D244")
 					(unit 1)
 				)
 				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048/fb70d53e-2011-4359-8040-afa96a1a3fec/e05004f1-100d-425c-847b-88375909e30a"
-					(reference "D53")
+					(reference "D4")
 					(unit 1)
 				)
 			)
