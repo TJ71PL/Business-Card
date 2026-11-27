@@ -162,6 +162,52 @@
 		)
 	)
 	(sheet
+		(at 228.6 76.2)
+		(size 25.4 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.254)
+			(type solid)
+		)
+		(fill
+			(color 255 255 194 1)
+		)
+		(uuid "f836db6f-2d7a-4fbd-a746-e33b0c79ca30")
+		(property "Sheetname" "NFC"
+			(at 228.6 75.4376 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "nfc.kicad_sch"
+			(at 228.6 102.2354 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Business-Card"
+				(path "/b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048"
+					(page "10")
+				)
+			)
+		)
+	)
+	(sheet
 		(at 127 114.3)
 		(size 25.4 25.4)
 		(exclude_from_sim no)

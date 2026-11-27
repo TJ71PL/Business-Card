@@ -64,7 +64,7 @@
           "min_island_area": 10.0,
           "min_thickness": 0.25,
           "pad_connection": 1,
-          "remove_islands": 0,
+          "remove_islands": 1,
           "thermal_relief_gap": 0.5,
           "thermal_relief_spoke_width": 0.5
         }
@@ -140,9 +140,9 @@
       },
       "rules": {
         "max_error": 0.005,
-        "min_clearance": 0.0,
+        "min_clearance": 0.09,
         "min_connection": 0.0,
-        "min_copper_edge_clearance": 0.5,
+        "min_copper_edge_clearance": 0.2,
         "min_groove_width": 0.0,
         "min_hole_clearance": 0.25,
         "min_hole_to_hole": 0.25,
@@ -153,9 +153,9 @@
         "min_text_height": 0.8,
         "min_text_thickness": 0.08,
         "min_through_hole_diameter": 0.3,
-        "min_track_width": 0.2,
-        "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_track_width": 0.09,
+        "min_via_annular_width": 0.05,
+        "min_via_diameter": 0.25,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -495,7 +495,7 @@
     "classes": [
       {
         "bus_width": 12,
-        "clearance": 0.2,
+        "clearance": 0.1,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
         "diff_pair_width": 0.2,
@@ -627,6 +627,12 @@
         "SHDW",
         "INT1",
         "INT2"
+      ],
+      "MOTION_BUS": [
+        "IN1",
+        "IN2",
+        "SDA",
+        "SCL"
       ]
     },
     "connection_grid_size": 50.0,
@@ -669,7 +675,7 @@
         "uuid": "b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048"
       }
     ],
-    "used_designators": "L1,D1-544,BT1,#PWR1-19,U1-5,R1-18,J1,C1-4",
+    "used_designators": "L1,D1-544,BT1,#PWR1-27,U1-5,R1-18,J1,C1-7,Y1",
     "variants": []
   },
   "sheets": [
@@ -708,6 +714,10 @@
     [
       "4aef317a-bfb6-4b23-a3d8-7a21f418df4a",
       "Motion Sensor"
+    ],
+    [
+      "f836db6f-2d7a-4fbd-a746-e33b0c79ca30",
+      "NFC"
     ]
   ],
   "text_variables": {},

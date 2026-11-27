@@ -1,0 +1,93 @@
+(version 1)
+
+# JLCPCB 6-layer, 1 oz outer / 0.5 oz inner - custom DRC rules for the business card
+# Source: jlcpcb.com/capabilities/pcb-capabilities + pcb-assembly-capabilities (checked 2026-11-26)
+# Target: KiCad 10.0.6
+#
+# Global absolute minimums go in Board Setup > Constraints (incl. silkscreen text height/thickness,
+# which this KiCad version does not accept as custom-rule constraints).
+# Later rules take precedence over earlier rules - keep the BGA/exception rules at the bottom.
+# Change 'U1' / 'J1' if your references differ.
+
+# ---------- Unconditional rules ----------
+# Edge: JLC min 0.2 mm, 0.3 mm used for the metal-frame fit
+# Silk: JLC pad to silkscreen 0.15 mm
+(rule "Edge and silkscreen clearance"
+  (constraint edge_clearance (min 0.3mm))
+  (constraint silk_clearance (min 0.15mm)))
+
+# ---------- Tracks / clearances ----------
+# JLC min track 0.09 mm; 0.1 mm used outside the BGA
+(rule "Track width (preferred)"
+  (constraint track_width (min 0.1mm))
+  (condition "A.Type == 'Track'"))
+
+# JLC: pad to track 0.1 mm (1 oz)
+(rule "Pad to track"
+  (constraint clearance (min 0.1mm))
+  (condition "A.Type == 'Pad' && B.Type == 'Track'"))
+
+# JLC: SMD pad to pad (different nets) 0.15 mm
+(rule "SMD pad to SMD pad"
+  (constraint clearance (min 0.15mm))
+  (condition "A.Pad_Type == 'SMD' && B.Pad_Type == 'SMD'"))
+
+# ---------- Vias (outside BGA) ----------
+# JLC preferred min via hole 0.2 mm, diameter = hole + 0.15 mm -> 0.35 mm, ring 0.075 mm
+# JLC: via hole to track 0.2 mm (outer and inner layers)
+(rule "Vias (preferred)"
+  (constraint hole_size (min 0.2mm))
+  (constraint via_diameter (min 0.35mm))
+  (constraint annular_width (min 0.075mm))
+  (constraint hole_clearance (min 0.2mm))
+  (condition "A.Type == 'Via'"))
+
+# ---------- Plated / non-plated holes ----------
+# annular_width checks vias only; keep PTH pad rings in footprints >= 0.15 mm (0.20 recommended)
+# JLC: PTH to track min 0.28 mm (0.35 recommended)
+(rule "PTH hole to copper (outer)"
+  (constraint hole_clearance (min 0.28mm))
+  (condition "A.Pad_Type == 'Through-hole'"))
+
+# JLC: inner-layer PTH pad hole to copper 0.3 mm
+(rule "PTH hole to copper (inner)"
+  (layer inner)
+  (constraint hole_clearance (min 0.3mm))
+  (condition "A.Pad_Type == 'Through-hole'"))
+
+# JLC: pad hole-to-hole 0.45 mm
+(rule "Pad hole to pad hole"
+  (constraint hole_to_hole (min 0.45mm))
+  (condition "A.Type == 'Pad' && B.Type == 'Pad'"))
+
+# JLC: min NPTH 0.5 mm, NPTH to track 0.2 mm
+(rule "NPTH size and clearance"
+  (constraint hole_size (min 0.5mm))
+  (constraint hole_clearance (min 0.2mm))
+  (condition "A.Pad_Type == 'NPTH, mechanical'"))
+
+# ---------- BGA U1 (overrides - keep near the end) ----------
+# Via-in-pad (epoxy filled + capped) is JLC's default process on 6+ layers.
+# JLC multilayer min via 0.15 / 0.25 mm
+(rule "BGA U1: via-in-pad"
+  (constraint hole_size (min 0.15mm))
+  (constraint via_diameter (min 0.25mm))
+  (constraint annular_width (min 0.05mm))
+  (condition "A.Type == 'Via' && A.intersectsCourtyard('U1')"))
+
+# JLC min track 0.09 mm
+(rule "BGA U1: fanout track width"
+  (constraint track_width (min 0.09mm))
+  (condition "A.Type == 'Track' && A.intersectsCourtyard('U1')"))
+
+# JLC: BGA pad to trace 0.09 mm (multilayer)
+(rule "BGA U1: copper clearance"
+  (constraint clearance (min 0.09mm))
+  (condition "A.intersectsCourtyard('U1') && B.intersectsCourtyard('U1')"))
+
+# ---------- Exceptions ----------
+# Mid-mount USB-C overhangs the board edge by design.
+(rule "USB-C J1 edge exception"
+  (severity ignore)
+  (constraint edge_clearance (min 0mm))
+  (condition "A.intersectsCourtyard('J1')"))
