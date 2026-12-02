@@ -633,6 +633,11 @@
         "IN2",
         "SDA",
         "SCL"
+      ],
+      "NFC_BUS": [
+        "SDA",
+        "SCL",
+        "INT"
       ]
     },
     "connection_grid_size": 50.0,
@@ -675,7 +680,7 @@
         "uuid": "b821d4f8-7aa7-4a58-b2c0-5d5b06f6e048"
       }
     ],
-    "used_designators": "L1,D1-544,BT1,#PWR1-27,U1-5,R1-18,J1,C1-7,Y1",
+    "used_designators": "AE1,L1,D1-544,BT1,#PWR1-34,U1-5,R1-18,J1,C1-9,Y1",
     "variants": []
   },
   "sheets": [
@@ -693,11 +698,11 @@
     ],
     [
       "e05004f1-100d-425c-847b-88375909e30a",
-      "Matrix 1"
+      "Matrix 2"
     ],
     [
       "63abeafd-c3ee-433d-823b-d54afad80476",
-      "Matrix 2"
+      "Matrix 1"
     ],
     [
       "2565bce9-38cf-4a96-ba37-c0ec70f241ac",

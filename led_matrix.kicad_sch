@@ -4,6 +4,13 @@
 	(generator_version "10.0")
 	(uuid "f571bc4c-dff1-4407-9de0-fdb1bfec37f1")
 	(paper "A4")
+	(title_block
+		(title "LED Matrix")
+		(date "2026-12-01")
+		(rev "v0")
+		(company "TJ71PL")
+		(comment 4 "Final Checks Incomplete")
+	)
 	(lib_symbols
 		(symbol "Device:LED"
 			(pin_numbers
@@ -206,6 +213,25 @@
 			)
 			(embedded_fonts no)
 		)
+	)
+	(text_box "08x09 Matrix\n0402 SMD\nOrange LED"
+		(exclude_from_sim no)
+		(at 203.2 38.2724 0)
+		(size 25.4 14.7174)
+		(margins 0.9525 0.9525 0.9525 0.9525)
+		(stroke
+			(width 0.254)
+			(type dash)
+		)
+		(fill
+			(type none)
+		)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "22dc5aec-0846-431d-97f8-06f0d6ecaa91")
 	)
 	(junction
 		(at 152.4 63.5)

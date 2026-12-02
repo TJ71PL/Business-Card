@@ -5,7 +5,8 @@
 	(uuid "41dd7d59-0b5f-4e6a-a540-df79bc1341d0")
 	(paper "A4")
 	(title_block
-		(date "2026-08-25")
+		(date "2026-12-01")
+		(rev "v0")
 		(company "TJ71PL")
 	)
 	(lib_symbols
@@ -280,6 +281,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "https://www.amazon.co.jp/-/en/EEMB-Battery-Connector-polarity-connector/dp/B08215N9R8/ref=pd_ci_mcx_mh_mcx_views_0_image"
+		(exclude_from_sim no)
+		(at 218.694 108.966 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "97855223-d65c-4020-a7cc-581f4b05a166")
+	)
 	(symbol
 		(lib_id "Device:Battery")
 		(at 177.8 82.55 0)
@@ -293,7 +304,7 @@
 		(fields_autoplaced yes)
 		(uuid "4e6e4f8b-a0af-4514-8e4d-d03440c5cacd")
 		(property "Reference" "BT1"
-			(at 181.61 80.7084 0)
+			(at 181.61 80.7085 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -303,8 +314,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "LP564546"
-			(at 181.61 83.2484 0)
+		(property "Value" "LP402535"
+			(at 181.61 83.2485 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

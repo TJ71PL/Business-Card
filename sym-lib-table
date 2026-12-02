@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "Business-card") (type "KiCad") (uri "${KIPRJMOD}/Business-card.kicad_sym") (options "") (descr ""))
+)
